@@ -1,0 +1,34 @@
+Privacy Policy for Astral Wings
+Last updated: july 7 2026
+HitudGames ("we," "us," "our") operates the mobile game Astral Wings ("the App"). This Privacy Policy explains what information we collect, how it's used, and your choices.
+1. Information We Collect
+Automatically collected:
+
+Device information (device model, OS version, unique device identifiers)
+App usage data (gameplay statistics, crash logs, session duration)
+Advertising identifiers (for ad personalization via Huawei Petal Ads)
+
+Purchase information:
+
+In-app purchase transaction data processed via Huawei In-App Purchases (IAP). We do not directly collect or store your payment details — these are handled by Huawei's payment systems.
+
+2. Third-Party Services
+The App uses the following third-party services, which may collect data as described in their own privacy policies:
+
+Huawei AGConnect — analytics and crash reporting (Huawei Privacy Policy)
+Huawei Petal Ads — ad serving and personalization
+Huawei In-App Purchases (IAP) — purchase processing
+
+3. How We Use Information
+
+To provide and improve gameplay features
+To process in-app purchases
+To display relevant advertisements
+To diagnose crashes and technical issues
+
+4. Data Sharing
+We do not sell your personal data. Data may be shared with the third-party services listed above solely to provide their respective functions (ads, purchases, analytics).
+5. Children's Privacy
+Astral Wings is not directed at children under 13 (or applicable local age of digital consent). We do not knowingly collect personal data from children.
+6. Your Choices
+You can manage ad personalization and permissions through your device settings. Uninstalling the App will stop all data collection by our systems.
